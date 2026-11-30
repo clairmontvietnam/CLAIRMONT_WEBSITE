@@ -40,3 +40,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-11-28 (T7) | Nhà sáng lập | Văn hoá doanh nghiệp nhỏ hình thành từ những quyết định hằng ngày | văn hoá doanh nghiệp → D | van-hoa-doanh-nghiep |
 | [x] | 2026-11-29 (CN) | Hỏi đáp | Ma trận BCG: doanh nghiệp vừa còn nên dùng không? | ma trận BCG → B | ma-tran-bcg |
 | [x] | 2026-11-30 (T2) | Chiến lược | Mô hình 5 áp lực cạnh tranh: đọc lợi nhuận của ngành | mô hình 5 áp lực cạnh tranh → B | mo-hinh-5-ap-luc-canh-tranh |
+| [x] | 2026-12-01 (T3) | Bất động sản | Chiến lược giá dự án bất động sản: từ mục tiêu kinh doanh đến bảng giá từng đợt | chiến lược giá dự án bất động sản → C | chien-luoc-gia-du-an-bat-dong-san |
