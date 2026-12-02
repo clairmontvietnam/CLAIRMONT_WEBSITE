@@ -42,3 +42,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-11-30 (T2) | Chiến lược | Mô hình 5 áp lực cạnh tranh: đọc lợi nhuận của ngành | mô hình 5 áp lực cạnh tranh → B | mo-hinh-5-ap-luc-canh-tranh |
 | [x] | 2026-12-01 (T3) | Bất động sản | Chiến lược giá dự án bất động sản: từ mục tiêu kinh doanh đến bảng giá từng đợt | chiến lược giá dự án bất động sản → C | chien-luoc-gia-du-an-bat-dong-san |
 | [x] | 2026-12-02 (T4) | Quản trị | Ma trận phân quyền: giao quyền mà không mất kiểm soát | ma trận phân quyền → D | ma-tran-phan-quyen |
+| [x] | 2026-12-03 (T5) | Thương hiệu | Mở rộng thương hiệu: khi nào tên cũ giúp sản phẩm mới | mở rộng thương hiệu → F | mo-rong-thuong-hieu |
