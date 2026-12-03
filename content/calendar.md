@@ -43,3 +43,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-01 (T3) | Bất động sản | Chiến lược giá dự án bất động sản: từ mục tiêu kinh doanh đến bảng giá từng đợt | chiến lược giá dự án bất động sản → C | chien-luoc-gia-du-an-bat-dong-san |
 | [x] | 2026-12-02 (T4) | Quản trị | Ma trận phân quyền: giao quyền mà không mất kiểm soát | ma trận phân quyền → D | ma-tran-phan-quyen |
 | [x] | 2026-12-03 (T5) | Thương hiệu | Mở rộng thương hiệu: khi nào tên cũ giúp sản phẩm mới | mở rộng thương hiệu → F | mo-rong-thuong-hieu |
+| [x] | 2026-12-04 (T6) | Chuỗi giá trị | Quản lý tồn kho mùa cao điểm: vì sao đơn hàng bị khuếch đại qua từng mắt xích | quản lý tồn kho → G | quan-ly-ton-kho |
