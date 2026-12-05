@@ -45,3 +45,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-03 (T5) | Thương hiệu | Mở rộng thương hiệu: khi nào tên cũ giúp sản phẩm mới | mở rộng thương hiệu → F | mo-rong-thuong-hieu |
 | [x] | 2026-12-04 (T6) | Chuỗi giá trị | Quản lý tồn kho mùa cao điểm: vì sao đơn hàng bị khuếch đại qua từng mắt xích | quản lý tồn kho → G | quan-ly-ton-kho |
 | [x] | 2026-12-05 (T7) | Nhà sáng lập | Ra quyết định quản trị: xác định đúng loại tình huống trước khi chọn cách làm | ra quyết định quản trị → B | ra-quyet-dinh-quan-tri |
+| [x] | 2026-12-06 (CN) | Hỏi đáp | OKR và KPI: doanh nghiệp vừa nên dùng thế nào? | OKR và KPI → B | okr-va-kpi |
