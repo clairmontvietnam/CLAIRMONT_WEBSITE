@@ -613,3 +613,6 @@ a.more:hover{border-color:var(--gold-2)}
 .cl-card p{margin:0;font-size:15px;color:var(--ivory-2)}
 .cl-logo{display:flex;align-items:center;justify-content:center;height:clamp(96px,9vw,128px);padding:18px 24px;border-radius:16px;background:#F6EFE3}
 .cl-logo img{display:block;max-width:min(240px,80%);max-height:100%;width:auto;height:auto;object-fit:contain}
+
+.bcard .visit{display:inline-block;margin-top:14px;font:600 11px/1.5 var(--f-label);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.bcard a:hover .visit{text-decoration:underline}

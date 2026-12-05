@@ -125,7 +125,7 @@ def org_graph():
         'slogan': o['slogan'], 'priceRange': 'Theo phạm vi dự án',
         'description': 'Clairmont Group (Công ty TNHH Clairmont Group, MST 0111450942) là doanh nghiệp tư vấn chiến lược, phát triển thương hiệu và phát triển chuỗi giá trị tại Hà Nội, thành lập năm 2021, chủ sở hữu các thương hiệu FLEUR, KỂ, MỜI.',
         'disambiguatingDescription': 'Công ty tư vấn chiến lược tại Hà Nội, Việt Nam; không liên quan đến The Clermont Group (Singapore).',
-        'brand': [{'@type': 'Brand', 'name': 'FLEUR'}, {'@type': 'Brand', 'name': 'KỂ', 'url': 'https://www.madebyke.vn/'}, {'@type': 'Brand', 'name': 'MỜI'}],
+        'brand': [{'@type': 'Brand', 'name': 'FLEUR', 'url': 'https://www.fleur.vn/'}, {'@type': 'Brand', 'name': 'KỂ', 'url': 'https://madebyke.vn/'}, {'@type': 'Brand', 'name': 'MỜI'}],
         'identifier': {'@type': 'PropertyValue', 'propertyID': 'Mã số thuế', 'value': o['tax']},
         'address': {'@type': 'PostalAddress', 'streetAddress': o['street'], 'addressLocality': o['locality'],
                     'addressRegion': o['region'], 'addressCountry': 'VN'},
