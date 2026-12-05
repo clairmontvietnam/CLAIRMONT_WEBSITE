@@ -370,6 +370,8 @@ def main():
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f'<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>' for u, d, pr in urls]
     sm.append(f'<url><loc>{SITE}/sateck-global/</loc><lastmod>{TODAY}</lastmod><priority>0.8</priority></url>')  # static partner site (not generated)
+    for _p in ('bo-suu-tap','doanh-nghiep','ve-sateck','lien-he'):
+        sm.append(f'<url><loc>{SITE}/sateck-global/{_p}/</loc><lastmod>{TODAY}</lastmod><priority>0.7</priority></url>')
     sm.append('</urlset>')
     write('sitemap.xml', '\n'.join(sm) + '\n')
     write('robots.txt', f'User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /tools/\nDisallow: /content/\nDisallow: /social/\n\nSitemap: {SITE}/sitemap.xml\n')
