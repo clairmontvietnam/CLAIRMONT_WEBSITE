@@ -47,3 +47,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-05 (T7) | Nhà sáng lập | Ra quyết định quản trị: xác định đúng loại tình huống trước khi chọn cách làm | ra quyết định quản trị → B | ra-quyet-dinh-quan-tri |
 | [x] | 2026-12-06 (CN) | Hỏi đáp | OKR và KPI: doanh nghiệp vừa nên dùng thế nào? | OKR và KPI → B | okr-va-kpi |
 | [x] | 2026-12-07 (T2) | Chiến lược | Quản trị rủi ro doanh nghiệp: phân loại đúng trước khi chọn cách kiểm soát | quản trị rủi ro doanh nghiệp → B | quan-tri-rui-ro-doanh-nghiep |
+| [x] | 2026-12-08 (T3) | Bất động sản | Phân kỳ dự án bất động sản: giữ quyền lựa chọn khi thị trường chưa rõ | phân kỳ dự án bất động sản → C | phan-ky-du-an-bat-dong-san |
