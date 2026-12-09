@@ -49,3 +49,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-07 (T2) | Chiến lược | Quản trị rủi ro doanh nghiệp: phân loại đúng trước khi chọn cách kiểm soát | quản trị rủi ro doanh nghiệp → B | quan-tri-rui-ro-doanh-nghiep |
 | [x] | 2026-12-08 (T3) | Bất động sản | Phân kỳ dự án bất động sản: giữ quyền lựa chọn khi thị trường chưa rõ | phân kỳ dự án bất động sản → C | phan-ky-du-an-bat-dong-san |
 | [x] | 2026-12-09 (T4) | Quản trị | Giữ chân nhân sự: tìm đúng nguyên nhân trước khi tăng lương | giữ chân nhân sự → D | giu-chan-nhan-su |
+| [x] | 2026-12-10 (T5) | Thương hiệu | Tài sản thương hiệu: đo đúng trước khi tăng quảng cáo | tài sản thương hiệu → F | tai-san-thuong-hieu |
