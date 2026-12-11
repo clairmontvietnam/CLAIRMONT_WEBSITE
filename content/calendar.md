@@ -51,3 +51,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-09 (T4) | Quản trị | Giữ chân nhân sự: tìm đúng nguyên nhân trước khi tăng lương | giữ chân nhân sự → D | giu-chan-nhan-su |
 | [x] | 2026-12-10 (T5) | Thương hiệu | Tài sản thương hiệu: đo đúng trước khi tăng quảng cáo | tài sản thương hiệu → F | tai-san-thuong-hieu |
 | [x] | 2026-12-11 (T6) | Chuỗi giá trị | Chiến lược chuỗi cung ứng: chọn theo đặc điểm nhu cầu của từng dòng sản phẩm | chiến lược chuỗi cung ứng → G | chien-luoc-chuoi-cung-ung |
+| [x] | 2026-12-12 (T7) | Nhà sáng lập | Quyền kiểm soát doanh nghiệp: giữ hay chia sẻ khi nhận vốn và người | quyền kiểm soát doanh nghiệp → B | quyen-kiem-soat-doanh-nghiep |
