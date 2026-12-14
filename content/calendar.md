@@ -54,3 +54,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-12 (T7) | Nhà sáng lập | Quyền kiểm soát doanh nghiệp: giữ hay chia sẻ khi nhận vốn và người | quyền kiểm soát doanh nghiệp → B | quyen-kiem-soat-doanh-nghiep |
 | [x] | 2026-12-13 (CN) | Hỏi đáp | Mô hình 4P: doanh nghiệp vừa còn nên dùng không? | mô hình 4P → E | mo-hinh-4p |
 | [x] | 2026-12-14 (T2) | Chiến lược | Hoạch định kịch bản: lập chiến lược khi tương lai chưa rõ | hoạch định kịch bản → B | hoach-dinh-kich-ban |
+| [x] | 2026-12-15 (T3) | Bất động sản | Mở bán dự án bất động sản: ai mua trước, ai mua sau | mở bán dự án bất động sản → C | mo-ban-du-an-bat-dong-san |
