@@ -57,3 +57,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-15 (T3) | Bất động sản | Mở bán dự án bất động sản: ai mua trước, ai mua sau | mở bán dự án bất động sản → C | mo-ban-du-an-bat-dong-san |
 | [x] | 2026-12-16 (T4) | Quản trị | Đánh giá hiệu quả đào tạo: đo đúng tầng trước khi tăng ngân sách | đánh giá hiệu quả đào tạo → D | danh-gia-hieu-qua-dao-tao |
 | [x] | 2026-12-17 (T5) | Thương hiệu | Lòng trung thành thương hiệu: phân biệt khách gắn bó với khách quay lại vì thuận tiện | lòng trung thành thương hiệu → F | long-trung-thanh-thuong-hieu |
+| [x] | 2026-12-18 (T6) | Chuỗi giá trị | Quan hệ đối tác chiến lược: xây cam kết và niềm tin trước khi ký hợp đồng dài hạn | quan hệ đối tác chiến lược → G | quan-he-doi-tac-chien-luoc |
