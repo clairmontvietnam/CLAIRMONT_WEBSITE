@@ -140,7 +140,7 @@ svg.logo{display:block;height:auto}
 .who span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:2px}
 
 /* projects */
-.proj{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .pcard{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;max-width:100%;border:1px solid var(--glass-b);
   background:linear-gradient(160deg,var(--gu-glow),var(--night))}
 .pcard .img{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s ease}

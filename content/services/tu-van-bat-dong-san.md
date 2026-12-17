@@ -43,17 +43,17 @@ Với dự án có thành phần kinh doanh, dịch vụ hoặc nghỉ dưỡng,
 
 Nhà sáng lập và Giám đốc Clairmont, bà Tô Thị Thu Thảo, có hơn 10 năm kinh nghiệm, trong đó phần lớn gắn với tư vấn cho chủ đầu tư các dự án bất động sản quy mô lớn.
 
-Năm 2019, bà tham gia tại Đại Quang Minh với các dự án Lâm viên sinh thái Thủ Thiêm và Quảng trường Đà Lạt. Nhà sáng lập từng tư vấn cho các chủ đầu tư Tân Á Đại Thành, Vạn Phúc Group, Đất Vàng, Gia Khang, CTS Group.
+Năm 2019, bà tham gia tại Đại Quang Minh với các dự án Lâm viên sinh thái Thủ Thiêm và Quảng trường Đà Lạt. Nhà sáng lập từng tư vấn cho các chủ đầu tư Vạn Phúc Group, Đất Vàng, Gia Khang, CTS Group.
 
 Kinh nghiệm tư vấn của Nhà sáng lập tại các dự án bao gồm:
 
+- Lâm viên sinh thái Thủ Thiêm — công viên sinh thái
+- Quảng trường Đà Lạt — không gian công cộng
 - Thăng Long Legend — phát triển đô thị
-- Meyhomes Capital Phú Quốc — đô thị nghỉ dưỡng
 - Vạn Phúc City — khu đô thị
-- Galia Hà Nội — nhà ở
 - Làng Mộc Miên — làng sinh thái cao cấp
 
-Đây là kinh nghiệm tư vấn của Nhà sáng lập, trải rộng từ khu đô thị, nhà ở đến đô thị nghỉ dưỡng và làng sinh thái. Clairmont không phải đơn vị thiết kế hay thi công các dự án này.
+Đây là kinh nghiệm tư vấn của Nhà sáng lập, trải rộng từ khu đô thị, không gian công cộng đến làng sinh thái. Clairmont không phải đơn vị thiết kế hay thi công các dự án này.
 
 ## Quy trình tư vấn dự án bất động sản
 
