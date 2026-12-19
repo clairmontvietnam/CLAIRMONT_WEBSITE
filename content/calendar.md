@@ -59,3 +59,4 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-17 (T5) | Thương hiệu | Lòng trung thành thương hiệu: phân biệt khách gắn bó với khách quay lại vì thuận tiện | lòng trung thành thương hiệu → F | long-trung-thanh-thuong-hieu |
 | [x] | 2026-12-18 (T6) | Chuỗi giá trị | Quan hệ đối tác chiến lược: xây cam kết và niềm tin trước khi ký hợp đồng dài hạn | quan hệ đối tác chiến lược → G | quan-he-doi-tac-chien-luoc |
 | [x] | 2026-12-19 (T7) | Nhà sáng lập | Chi phí chìm: khi nào nên dừng một dự án kinh doanh | chi phí chìm → B | chi-phi-chim |
+| [x] | 2026-12-20 (CN) | Hỏi đáp | Điểm nghẽn doanh nghiệp: nên tháo gỡ chỗ nào trước? | điểm nghẽn doanh nghiệp → D | diem-nghen-doanh-nghiep |
