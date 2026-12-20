@@ -66,7 +66,7 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-20 (CN, bài thêm) | Chiến lược | Chiến lược khác biệt hoá: chọn một giá trị dẫn đầu | chiến lược khác biệt hoá → B | chien-luoc-khac-biet-hoa |
 | [x] | 2026-12-20 (CN, bài thêm) | Chiến lược | Khởi nghiệp ít vốn: giới hạn khoản lỗ trước khi tính lãi | khởi nghiệp ít vốn → B | khoi-nghiep-it-von |
 | [x] | 2026-12-20 (CN, bài thêm) | Nhà sáng lập | Chọn người đồng sáng lập: vì sao cần cẩn trọng với 50–50 | chọn người đồng sáng lập → B | chon-nguoi-dong-sang-lap |
-| [ ] | 2026-12-21 (T2) | Chiến lược | Biên lợi nhuận: thử sức chịu đựng khi giá giảm và chi phí tăng (xem Ghi chú 1) | biên lợi nhuận → B |  |
+| [x] | 2026-12-21 (T2) | Chiến lược | Biên lợi nhuận: thử sức chịu đựng khi giá giảm và chi phí tăng (xem Ghi chú 1) | biên lợi nhuận → B | bien-loi-nhuan |
 | [ ] | 2026-12-23 (T4) | Quản trị | Các giai đoạn phát triển doanh nghiệp: mỗi giai đoạn một câu hỏi quản trị (xem Ghi chú 2) | các giai đoạn phát triển doanh nghiệp → D |  |
 
 ## Ghi chú cho hai bài xếp lịch ngày 21/12 và 23/12/2026
