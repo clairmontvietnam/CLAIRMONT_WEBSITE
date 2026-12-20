@@ -60,3 +60,18 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-18 (T6) | Chuỗi giá trị | Quan hệ đối tác chiến lược: xây cam kết và niềm tin trước khi ký hợp đồng dài hạn | quan hệ đối tác chiến lược → G | quan-he-doi-tac-chien-luoc |
 | [x] | 2026-12-19 (T7) | Nhà sáng lập | Chi phí chìm: khi nào nên dừng một dự án kinh doanh | chi phí chìm → B | chi-phi-chim |
 | [x] | 2026-12-20 (CN) | Hỏi đáp | Điểm nghẽn doanh nghiệp: nên tháo gỡ chỗ nào trước? | điểm nghẽn doanh nghiệp → D | diem-nghen-doanh-nghiep |
+| [x] | 2026-12-20 (CN, bài thêm) | Chiến lược | Đánh giá cơ hội kinh doanh: phân biệt cơ hội của thị trường với cơ hội của doanh nghiệp | đánh giá cơ hội kinh doanh → B | danh-gia-co-hoi-kinh-doanh |
+| [x] | 2026-12-20 (CN, bài thêm) | Thương hiệu | Giới thiệu doanh nghiệp trong 15 giây | giới thiệu doanh nghiệp → E | gioi-thieu-doanh-nghiep |
+| [x] | 2026-12-20 (CN, bài thêm) | Hỏi đáp | Doanh nghiệp thiếu vốn: phân biệt triệu chứng với nguyên nhân | doanh nghiệp thiếu vốn → D | doanh-nghiep-thieu-von |
+| [x] | 2026-12-20 (CN, bài thêm) | Chiến lược | Chiến lược khác biệt hoá: chọn một giá trị dẫn đầu | chiến lược khác biệt hoá → B | chien-luoc-khac-biet-hoa |
+| [x] | 2026-12-20 (CN, bài thêm) | Chiến lược | Khởi nghiệp ít vốn: giới hạn khoản lỗ trước khi tính lãi | khởi nghiệp ít vốn → B | khoi-nghiep-it-von |
+| [x] | 2026-12-20 (CN, bài thêm) | Nhà sáng lập | Chọn người đồng sáng lập: vì sao cần cẩn trọng với 50–50 | chọn người đồng sáng lập → B | chon-nguoi-dong-sang-lap |
+| [ ] | 2026-12-21 (T2) | Chiến lược | Biên lợi nhuận: thử sức chịu đựng khi giá giảm và chi phí tăng (xem Ghi chú 1) | biên lợi nhuận → B |  |
+| [ ] | 2026-12-23 (T4) | Quản trị | Các giai đoạn phát triển doanh nghiệp: mỗi giai đoạn một câu hỏi quản trị (xem Ghi chú 2) | các giai đoạn phát triển doanh nghiệp → D |  |
+
+## Ghi chú cho hai bài xếp lịch ngày 21/12 và 23/12/2026
+
+Hai bài này tiếp nối nhóm bài "từ ý tưởng đến doanh nghiệp" đăng ngày 20/12/2026 (bài mở đầu: danh-gia-co-hoi-kinh-doanh). Ghi nguồn cuối bài theo đúng mẫu dòng "*Nguồn: …*" trong bài đó: môn "Biến ý tưởng thành cơ đồ" do ông Trần Bằng Việt giảng dạy tại lớp CEO Hà Nội 10; phần phân tích và ví dụ do Clairmont thực hiện. Diễn giải bằng lời của Clairmont, không chép nguyên văn bài giảng. Có liên kết về bài mở đầu.
+
+1. **Biên lợi nhuận.** Ý từ bài học: biên lợi nhuận đủ dày là khi giá giảm 15–20% và chi phí tăng 15–20% doanh nghiệp vẫn tồn tại được (đây là kinh nghiệm giảng dạy, không phải quy luật). Học thuyết gợi ý (tự kiểm chứng trước khi dùng): Michael V. Marn & Robert L. Rosiello, "Managing Price, Gaining Profit", Harvard Business Review (1992), hoặc phân tích điểm hoà vốn. Ví dụ giả định phải tính lại bằng máy. Không phải tư vấn tài chính.
+2. **Các giai đoạn phát triển doanh nghiệp.** Ý từ bài học: bảy giai đoạn, mỗi giai đoạn một câu hỏi: ý tưởng (có đáng theo đuổi), khám phá (nỗi đau có thật, khách chịu trả tiền), xác nhận (đã có người trả tiền), hiệu quả (từng đơn có lãi), mở rộng (thêm tiền có thêm lãi), duy trì (vắng chủ vẫn ổn), bảo toàn (giữ gọn hay mở mới). Học thuyết gợi ý (tự kiểm chứng): Neil C. Churchill & Virginia L. Lewis, "The Five Stages of Small Business Growth", Harvard Business Review (1983). KHÔNG dùng mô hình Greiner (đã có ở bài dau-hieu-can-tai-cau-truc-doanh-nghiep).
