@@ -68,7 +68,7 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-20 (CN, bài thêm) | Nhà sáng lập | Chọn người đồng sáng lập: vì sao cần cẩn trọng với 50–50 | chọn người đồng sáng lập → B | chon-nguoi-dong-sang-lap |
 | [x] | 2026-12-21 (T2) | Chiến lược | Biên lợi nhuận: thử sức chịu đựng khi giá giảm và chi phí tăng (xem Ghi chú 1) | biên lợi nhuận → B | bien-loi-nhuan |
 | [x] | 2026-12-22 (T3) | Bất động sản | Phân phối dự án bất động sản: thiết kế cơ chế với đại lý | phân phối dự án bất động sản → C | phan-phoi-du-an-bat-dong-san |
-| [ ] | 2026-12-23 (T4) | Quản trị | Các giai đoạn phát triển doanh nghiệp: mỗi giai đoạn một câu hỏi quản trị (xem Ghi chú 2) | các giai đoạn phát triển doanh nghiệp → D |  |
+| [x] | 2026-12-23 (T4) | Quản trị | Các giai đoạn phát triển doanh nghiệp: mỗi giai đoạn một câu hỏi quản trị (xem Ghi chú 2) | các giai đoạn phát triển doanh nghiệp → D | cac-giai-doan-phat-trien-doanh-nghiep |
 
 ## Ghi chú cho hai bài xếp lịch ngày 21/12 và 23/12/2026
 
