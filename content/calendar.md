@@ -71,6 +71,7 @@ Trụ cột theo thứ trong tuần (dùng khi hết lịch): T2 Chiến lược
 | [x] | 2026-12-23 (T4) | Quản trị | Các giai đoạn phát triển doanh nghiệp: mỗi giai đoạn một câu hỏi quản trị (xem Ghi chú 2) | các giai đoạn phát triển doanh nghiệp → D | cac-giai-doan-phat-trien-doanh-nghiep |
 | [x] | 2026-12-24 (T5) | Thương hiệu | Đặt tên thương hiệu: sáu tiêu chí trước khi chọn | đặt tên thương hiệu → F | dat-ten-thuong-hieu |
 | [x] | 2026-12-25 (T6) | Chuỗi giá trị | Kênh phân phối: chọn từ dịch vụ khách hàng cần | kênh phân phối → G | kenh-phan-phoi |
+| [x] | 2026-12-26 (T7) | Nhà sáng lập | Tổng kết cuối năm: soát lại giả định, không chỉ số liệu | tổng kết cuối năm → B | tong-ket-cuoi-nam |
 
 ## Ghi chú cho hai bài xếp lịch ngày 21/12 và 23/12/2026
 
